@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348877519194",
+    "project_id": "spacenewscore2",
+    "storage_bucket": "spacenewscore2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348877519194:android:053ae6fe9600284019db63",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBH5hDN2aXyauohmSPCFzQijVsySIlm00"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
